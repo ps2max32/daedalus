@@ -1,6 +1,6 @@
 /* ps2_posix.c: the POSIX calls under picolibc's stdio and libc++'s
    filesystem, on the IOP file server (<mx/sif.h>). From the Descent 3 port
-   (apps/descent3/ps2), with ps2_host_path for the ROM's mapping.
+   (games/descent3/ps2), with ps2_host_path for the ROM's mapping.
 
    The paths are Unix ones: "/" is the directory of the ELF, so "/roms/a.z64"
    is "roms/a.z64" there; a relative path is taken from the

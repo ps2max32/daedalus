@@ -138,7 +138,7 @@ $(OUT)/daedalus.elf: $(OBJS) $(MXGL_OBJS) $(HLSL_OBJS) $(MX_LIB) $(MX_CRT0) $(MX
 	$(call link,$@,--error-limit=0 --defsym=__mx_stack_size=0x40000 $(MX_CRT0) $(OBJS) $(HLSL_OBJS) \
 	  $(MXGL_OBJS) --start-group $(LIBC_LIBS) --end-group)
 
-# ---- picolibc and libc++ (as apps/descent3) -----------------------------------
+# ---- picolibc and libc++ (as games/descent3) -----------------------------------
 cxxlib: $(LIBCXX_A)
 $(LIBCXX)/lib/libc++abi.a: $(LIBCXX_A) ;
 $(MXGL_OBJS): $(PICOLIBC_A)
